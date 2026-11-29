@@ -1,6 +1,6 @@
-# 8-Bit Unsigned Restoring Divider in SystemVerilog
+# 8-Bit Unsigned Restoring Divider
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-restoring-divider/)
+[Open the interactive lab](https://thinh-2149.github.io/8-bit-restoring-divider/)
 
 start latches unsigned operands when idle. Eight more edges produce quotient and remainder. done pulses for one edge. A zero divisor completes immediately with the error flag set and numeric outputs cleared.
 
@@ -47,4 +47,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-restoring-divider/actions/runs/46258971324).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/8-bit-restoring-divider/actions/runs/46258971324).
